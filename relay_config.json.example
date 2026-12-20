@@ -1,0 +1,4 @@
+{
+  "relay_url": "https://YOUR-RELAY-DOMAIN.example",
+  "api_key": "PASTE_THE_SAME_LONG_RANDOM_KEY_USED_BY_RELAY"
+}

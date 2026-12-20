@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+relay_config.json
+relay_data/
+SharedFiles/
+.env
+*.zip.tmp
